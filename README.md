@@ -8,6 +8,10 @@ This project implements a Moore finite state machine (FSM) to control a traffic 
 - Moore machine (output depends only on state)
 - Fully synchronous design
 
+## Waveform Output
+
+![Waveform](waveform.png)
+
 ## Tools Used
 - Verilog HDL
 - Icarus Verilog (Simulation)
